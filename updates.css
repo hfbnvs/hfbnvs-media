@@ -1,0 +1,15 @@
+/* HFBNVS updates: real logos, hero photo, golden circle badge */
+.brand-logo{display:block;height:64px;width:auto;border-radius:6px}
+.footer-logo{display:block;height:64px;width:auto;border-radius:6px}
+
+/* Hero: founder photo fills the box, sits behind the label and caption */
+.hero-art{position:relative;overflow:hidden;isolation:isolate}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 15%;z-index:-2}
+.hero-art::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(to top,rgba(6,24,56,.92) 0%,rgba(6,24,56,.45) 35%,rgba(6,24,56,0) 65%)}
+
+/* Golden Circle badge */
+.golden-badge{display:block;width:100%;max-width:340px;height:auto;border-radius:50%;margin:0 auto}
+
+/* Video */
+.watch-video video{width:100%;display:block;background:#000}
