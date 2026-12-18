@@ -1,0 +1,25 @@
+/* Added for the HFBNVS stories. Does not change styles.css */
+.story-grid.story-grid-4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.story-grid-4 .story-feature{grid-column:auto}
+.story-grid-4 .story-image{min-height:260px;position:relative;display:block}
+.story-grid-4 .image-kicker{position:absolute;left:14px;bottom:14px;background:rgba(5,29,77,.82);color:#fff;padding:6px 10px;font-size:11px;letter-spacing:.12em}
+.story-image-link{display:block;text-decoration:none}
+@media(max-width:700px){.story-grid.story-grid-4{grid-template-columns:1fr}}
+.post-wrap{padding:48px 20px 72px}
+.post{max-width:780px;margin:0 auto;background:#fbf9f4;color:#1d2433;padding:40px 44px;border-radius:6px;font-family:'DM Sans',system-ui,sans-serif;font-size:18px;line-height:1.75}
+.post h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.9rem,4.6vw,2.7rem);line-height:1.15;margin:.2em 0 .7em;color:#051d4d}
+.post h2{font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;color:#051d4d;margin:1.9em 0 .4em;padding-left:12px;border-left:4px solid #d9a52b}
+.post p,.post li{margin:0 0 1em}
+.post ul{padding-left:1.2em}
+.post a{color:#0a2a6b}
+.post .button{color:#051d4d;text-decoration:none}
+.post-cat{font-size:12px;font-weight:700;letter-spacing:.16em;color:#b98a14;margin:18px 0 0}
+.post-back{font-size:14px;font-weight:600;text-decoration:none}
+.post-hero{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;border-radius:6px;margin:8px 0 28px}
+.post blockquote{margin:2.4em 0 0;padding:20px 24px;background:#051d4d;color:#fff;border-radius:6px;font-size:.95rem;line-height:1.6}
+.post blockquote strong{color:#d9a52b}
+@media(max-width:600px){.post{padding:26px 20px;font-size:17px}}
+
+.watch-panel.watch-video{display:block;padding:0;overflow:hidden;min-height:0;text-align:left}
+.watch-video video{display:block;width:100%;height:auto;max-height:520px;background:#000}
+.watch-video .video-caption{display:block;padding:14px 18px;font-size:.95rem;line-height:1.4}
