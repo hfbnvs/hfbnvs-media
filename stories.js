@@ -23,7 +23,9 @@ window.HFBNVS_STORIES = [
   { href: "post7.html", depts: ["power"], image: "maryjane-card.jpg", pos: "center 20%", kicker: "SAPOR LIBERTAS", meta1: "POWER &amp; INFLUENCE", meta2: "THE CO-FOUNDER",
     title: "The Flavour of Liberty: The Co-Founder at the Core of Everything HFBNVS Does", excerpt: "MaryJane Onyowo Pine, Sapor Libertas, and the freedom to achieve more.", alt: "MaryJane Onyowo Pine, Co-Founder of HFBNVS" },
   { href: "post8.html", depts: ["mind"], image: "alpine-with-spear.jpg", pos: "55% center", kicker: "THE TRIBE", meta1: "MIND &amp; SOCIETY", meta2: "OUR 23-YEAR PROMISE",
-    title: "A Word for the History Books: The Tribe, the Spear and Our 23-Year Promise", excerpt: "The word we want found only in dictionaries and history books, and the spear we carry to get there.", alt: "Our founder, Alpine, holding the HFBNVS spear" }
+    title: "A Word for the History Books: The Tribe, the Spear and Our 23-Year Promise", excerpt: "The word we want found only in dictionaries and history books, and the spear we carry to get there.", alt: "Our founder, Alpine, holding the HFBNVS spear" },
+  { href: "post9.html", depts: ["business"], image: "hfbnvs-instagram-frame.png", pos: "center 25%", kicker: "PROJECT ADAMAWA", meta1: "BUSINESS &amp; ENTERPRISE", meta2: "EMPIRE OF MIND",
+    title: "We Have Been Building in the Dark. Here Is How We Switch the Light On.", excerpt: "Most of what Nigeria needs is already standing. It just isn&#x2019;t aligned, and Adamawa is where we test it.", alt: "A man in a navy suit holding up a large hfbnvs Instagram-style frame" }
 ];
 (function () {
   var D = window.HFBNVS_DEPTS, S = window.HFBNVS_STORIES;
