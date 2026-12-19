@@ -35,9 +35,7 @@ window.HFBNVS_STORIES = [
   { href: "post13.html", depts: ["people", "business"], image: "stella-afx26-stage.jpg", pos: "center 30%", kicker: "PEOPLE BUILDING THE ROOM", meta1: "PEOPLE &amp; CULTURE", meta2: "ZIMCY OF AFRICA",
     title: "Zimcy of Africa: Ndzim Stella Ijai Is Building a Room Bigger Than Fashion", excerpt: "She started on her mother&#x2019;s borrowed sewing machine. Now her creativity points beyond fashion, toward development for Africa.", alt: "Ndzim Stella Ijai on stage at Adamawa Fashion XPO 26" },
   { href: "post14.html", depts: ["business", "people"], image: "olatunbosun-portrait.jpg", pos: "center 25%", kicker: "MENTORS INNOVATION HUB", meta1: "BUSINESS &amp; ENTERPRISE", meta2: "TALENT MEETS OPPORTUNITY",
-    title: "Where Talent Meets Opportunity: Olatunbosun Adeniyi and the Hub That Builds People", excerpt: "Recognising the founder of MIHub for marrying talent with opportunity, especially in tech.", alt: "Olatunbosun Adeniyi, Founder and CEO of Mentors Innovation Hub Nigeria" },
-  { href: "post15.html", depts: ["power"], image: "roman-warrior-golden-temple.jpg", pos: "center 20%", kicker: "THE CALL", meta1: "POWER &amp; INFLUENCE", meta2: "SAPOR LIBERTAS",
-    title: "Energy Moves People, Structure Keeps Them Moving, and We Are Calling Those Who Can Build", excerpt: "Energy drives behavior, and entertainment is the strongest energy there is. A call, with Roman roots, to those with the power to build.", alt: "Illustration of a Roman commander in gilded armour and a crimson cloak" }
+    title: "Where Talent Meets Opportunity: Olatunbosun Adeniyi and the Hub That Builds People", excerpt: "Recognising the founder of MIHub for marrying talent with opportunity, especially in tech.", alt: "Olatunbosun Adeniyi, Founder and CEO of Mentors Innovation Hub Nigeria" }
 ];
 (function () {
   var D = window.HFBNVS_DEPTS, S = window.HFBNVS_STORIES;
@@ -74,3 +72,5 @@ window.HFBNVS_STORIES = [
     }
   });
 })();
+
+window.HFBNVS_STORIES.push(...[{"href":"post15.html","depts":["power"],"image":"roman-warrior-golden-temple.jpg","pos":"center","kicker":"THE CALL","meta1":"POWER &amp; INFLUENCE","meta2":"THE CALL","title":"Energy Moves People, Structure Keeps Them Moving, and We Are Calling Those Who Can Build","excerpt":"A call to those who can build structures that turn entertainment into lasting opportunity.","alt":"Illustration of a Roman commander"},{"href":"post16.html","depts":["mind","business","power"],"image":"images/blueprint-the-road.png","pos":"center","kicker":"THE BLUEPRINT","meta1":"MIND &amp; SOCIETY","meta2":"PROJECT ADAMAWA","title":"The Road That Outlasts the Music","excerpt":"The freedom to achieve more, and the blueprint we are drawing to carry people for centuries.","alt":"The HFBNVS road blueprint"}]);
