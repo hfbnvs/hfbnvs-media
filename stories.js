@@ -27,7 +27,9 @@ window.HFBNVS_STORIES = [
   { href: "post9.html", depts: ["business"], image: "hfbnvs-instagram-frame.png", pos: "center 25%", kicker: "PROJECT ADAMAWA", meta1: "BUSINESS &amp; ENTERPRISE", meta2: "EMPIRE OF MIND",
     title: "We Have Been Building in the Dark. Here Is How We Switch the Light On.", excerpt: "Most of what Nigeria needs is already standing. It just isn&#x2019;t aligned, and Adamawa is where we test it.", alt: "A man in a navy suit holding up a large hfbnvs Instagram-style frame" },
   { href: "post10.html", depts: ["media", "mind"], image: "empire-of-mind-podcast.jpg", pos: "center 30%", kicker: "EMPIRE OF MIND", meta1: "DOCUMENTARIES &amp; MEDIA", meta2: "THE PODCAST",
-    title: "Seven Reasons to Press Play on Empire of Mind", excerpt: "Africa&#x2019;s first podcast making mental literacy a basic human right, and what it brings you.", alt: "The Empire of Mind podcast poster" }
+    title: "Seven Reasons to Press Play on Empire of Mind", excerpt: "Africa&#x2019;s first podcast making mental literacy a basic human right, and what it brings you.", alt: "The Empire of Mind podcast poster" },
+  { href: "post11.html", depts: ["business"], image: "yes26-summit-organizers.jpg", pos: "center 35%", kicker: "YOUTH ENTREPRENEURSHIP SUMMIT", meta1: "BUSINESS &amp; ENTERPRISE", meta2: "THE ORGANIZER",
+    title: "Thank You, Hajiya Mariam Korau: Someone Has to Build the Room", excerpt: "A thank you to the organizer of the Youth Entrepreneurship Summit, and to everyone who builds the room where young businesses get their turn.", alt: "Five people holding up Youth Entrepreneurship Summit flyers" }
 ];
 (function () {
   var D = window.HFBNVS_DEPTS, S = window.HFBNVS_STORIES;
