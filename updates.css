@@ -13,10 +13,3 @@
 
 /* Video */
 .watch-video video{width:100%;display:block;background:#000}
-
-/* Keep full photographs visible on wider screens. */
-@media (min-width: 851px) {
-  .story-image { background-size:contain !important; background-position:center !important; background-color:#eeeae0 !important; }
-  .hero-slider .hs-bg { background-size:contain; background-position:center !important; animation:none !important; }
-  .post-hero { object-fit:contain; }
-}
