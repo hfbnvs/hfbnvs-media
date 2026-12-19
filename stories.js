@@ -29,7 +29,11 @@ window.HFBNVS_STORIES = [
   { href: "post10.html", depts: ["media", "mind"], image: "empire-of-mind-podcast.jpg", pos: "center 30%", kicker: "EMPIRE OF MIND", meta1: "DOCUMENTARIES &amp; MEDIA", meta2: "THE PODCAST",
     title: "Seven Reasons to Press Play on Empire of Mind", excerpt: "Africa&#x2019;s first podcast making mental literacy a basic human right, and what it brings you.", alt: "The Empire of Mind podcast poster" },
   { href: "post11.html", depts: ["business"], image: "yes26-summit-organizers.jpg", pos: "center 35%", kicker: "YOUTH ENTREPRENEURSHIP SUMMIT", meta1: "BUSINESS &amp; ENTERPRISE", meta2: "THE ORGANIZER",
-    title: "Thank You, Hajiya Mariam Korau: Someone Has to Build the Room", excerpt: "A thank you to the organizer of the Youth Entrepreneurship Summit, and to everyone who builds the room where young businesses get their turn.", alt: "Five people holding up Youth Entrepreneurship Summit flyers" }
+    title: "Thank You, Hajiya Mariam Korau: Someone Has to Build the Room", excerpt: "A thank you to the organizer of the Youth Entrepreneurship Summit, and to everyone who builds the room where young businesses get their turn.", alt: "Five people holding up Youth Entrepreneurship Summit flyers" },
+  { href: "post12.html", depts: ["people"], image: "vivian-queen-vee.jpg", pos: "center 28%", kicker: "PEOPLE BUILDING THE ROOM", meta1: "PEOPLE &amp; CULTURE", meta2: "VIVIAN",
+    title: "Vivian Builds the Room: Chess, Charity and a Seat for the Next Player", excerpt: "The founder of Queen Vee Chess Academy, and the charity she built around the game.", alt: "Vivian, founder of Queen Vee Chess Academy" },
+  { href: "post13.html", depts: ["people", "business"], image: "stella-afx26-stage.jpg", pos: "center 30%", kicker: "PEOPLE BUILDING THE ROOM", meta1: "PEOPLE &amp; CULTURE", meta2: "ZIMCY OF AFRICA",
+    title: "Zimcy of Africa: Ndzim Stella Ijai Is Building a Room Bigger Than Fashion", excerpt: "A fashion designer whose creativity points beyond fashion, toward development for Africa.", alt: "Ndzim Stella Ijai on stage at Adamawa Fashion XPO 26" }
 ];
 (function () {
   var D = window.HFBNVS_DEPTS, S = window.HFBNVS_STORIES;
