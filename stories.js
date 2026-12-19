@@ -25,7 +25,9 @@ window.HFBNVS_STORIES = [
   { href: "post8.html", depts: ["mind"], image: "alpine-with-spear.jpg", pos: "55% center", kicker: "THE TRIBE", meta1: "MIND &amp; SOCIETY", meta2: "OUR 23-YEAR PROMISE",
     title: "A Word for the History Books: The Tribe, the Spear and Our 23-Year Promise", excerpt: "The word we want found only in dictionaries and history books, and the spear we carry to get there.", alt: "Our founder, Alpine, holding the HFBNVS spear" },
   { href: "post9.html", depts: ["business"], image: "hfbnvs-instagram-frame.png", pos: "center 25%", kicker: "PROJECT ADAMAWA", meta1: "BUSINESS &amp; ENTERPRISE", meta2: "EMPIRE OF MIND",
-    title: "We Have Been Building in the Dark. Here Is How We Switch the Light On.", excerpt: "Most of what Nigeria needs is already standing. It just isn&#x2019;t aligned, and Adamawa is where we test it.", alt: "A man in a navy suit holding up a large hfbnvs Instagram-style frame" }
+    title: "We Have Been Building in the Dark. Here Is How We Switch the Light On.", excerpt: "Most of what Nigeria needs is already standing. It just isn&#x2019;t aligned, and Adamawa is where we test it.", alt: "A man in a navy suit holding up a large hfbnvs Instagram-style frame" },
+  { href: "post10.html", depts: ["media", "mind"], image: "empire-of-mind-podcast.jpg", pos: "center 30%", kicker: "EMPIRE OF MIND", meta1: "DOCUMENTARIES &amp; MEDIA", meta2: "THE PODCAST",
+    title: "Seven Reasons to Press Play on Empire of Mind", excerpt: "Africa&#x2019;s first podcast making mental literacy a basic human right, and what it brings you.", alt: "The Empire of Mind podcast poster" }
 ];
 (function () {
   var D = window.HFBNVS_DEPTS, S = window.HFBNVS_STORIES;
