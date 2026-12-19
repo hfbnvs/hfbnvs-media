@@ -20,3 +20,12 @@
 .p56-about{margin-top:44px;padding:24px 26px;background:#061838;color:#e8ecf5;border-radius:6px;font-size:.95rem;line-height:1.65}
 .p56-about strong{display:block;margin-bottom:8px;color:#d4a843;letter-spacing:.14em;font-size:.78rem;text-transform:uppercase}
 .p56-about p{margin:0}
+
+/* added for posts 1-4 and 7 */
+.p56-article ul{margin:0 0 22px;padding-left:1.4rem;list-style:disc}
+.p56-article ul li{list-style:disc}
+.p56-article ol li{list-style:decimal}
+.p56-note{padding:14px 18px;background:#efe7d3;border-left:4px solid #d4a843;border-radius:4px;font-size:.98rem}
+.p56-foot{margin-top:18px;color:#6b7280;font-size:.9rem}
+.p56-figure-small img{max-width:420px;margin:0 auto}
+.p56-figure-small figcaption{text-align:center}
