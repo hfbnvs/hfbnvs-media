@@ -35,7 +35,9 @@ window.HFBNVS_STORIES = [
   { href: "post13.html", depts: ["people", "business"], image: "stella-afx26-stage.jpg", pos: "center 30%", kicker: "PEOPLE BUILDING THE ROOM", meta1: "PEOPLE &amp; CULTURE", meta2: "ZIMCY OF AFRICA",
     title: "Zimcy of Africa: Ndzim Stella Ijai Is Building a Room Bigger Than Fashion", excerpt: "She started on her mother&#x2019;s borrowed sewing machine. Now her creativity points beyond fashion, toward development for Africa.", alt: "Ndzim Stella Ijai on stage at Adamawa Fashion XPO 26" },
   { href: "post14.html", depts: ["business", "people"], image: "olatunbosun-portrait.jpg", pos: "center 25%", kicker: "MENTORS INNOVATION HUB", meta1: "BUSINESS &amp; ENTERPRISE", meta2: "TALENT MEETS OPPORTUNITY",
-    title: "Where Talent Meets Opportunity: Olatunbosun Adeniyi and the Hub That Builds People", excerpt: "Recognising the founder of MIHub for marrying talent with opportunity, especially in tech.", alt: "Olatunbosun Adeniyi, Founder and CEO of Mentors Innovation Hub Nigeria" }
+    title: "Where Talent Meets Opportunity: Olatunbosun Adeniyi and the Hub That Builds People", excerpt: "Recognising the founder of MIHub for marrying talent with opportunity, especially in tech.", alt: "Olatunbosun Adeniyi, Founder and CEO of Mentors Innovation Hub Nigeria" },
+  { href: "post15.html", depts: ["power"], image: "roman-warrior-golden-temple.jpg", pos: "center 20%", kicker: "THE CALL", meta1: "POWER &amp; INFLUENCE", meta2: "SAPOR LIBERTAS",
+    title: "Energy Moves People, Structure Keeps Them Moving, and We Are Calling Those Who Can Build", excerpt: "Energy drives behavior, and entertainment is the strongest energy there is. A call, with Roman roots, to those with the power to build.", alt: "Illustration of a Roman commander in gilded armour and a crimson cloak" }
 ];
 (function () {
   var D = window.HFBNVS_DEPTS, S = window.HFBNVS_STORIES;
