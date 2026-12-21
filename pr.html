@@ -31,6 +31,7 @@ li{margin-bottom:6px}
 <button data-t="lead" aria-pressed="true">Lead my event</button>
 <button data-t="cover" aria-pressed="false">Cover my event</button>
 <button data-t="staff" aria-pressed="false">Staff your brand</button>
+<button data-t="job" aria-pressed="false">Find a job</button>
 <button data-t="join" aria-pressed="false">Join as a PR</button>
 </div>
 
@@ -98,6 +99,21 @@ li{margin-bottom:6px}
 </form>
 </section>
 
+<section id="job" hidden>
+<h2>Are you looking for a job?</h2>
+<p>Tell us your skill. We will contact you when a suitable opening or training comes up. Signing up does not guarantee a job.</p>
+<form data-s="Job seeker sign-up">
+<input name="Name" placeholder="Your name" required aria-label="Your name">
+<input name="WhatsApp" type="tel" placeholder="WhatsApp number" required aria-label="WhatsApp number">
+<input name="City" placeholder="Your city" required aria-label="Your city">
+<select name="Field" required aria-label="Where you want to work"><option value="">Where do you want to work?</option><option>Fashion houses, designers and tailors</option><option>Creators, photographers and video makers</option><option>Musicians, MCs, DJs and event planners</option><option>Venues, hotels, lounges and eateries</option><option>Brands, NGOs and institutions</option></select>
+<input name="Skill" placeholder="Your skill or role (tailor, DJ, waiter…)" required aria-label="Your skill or role">
+<textarea name="Experience" placeholder="Experience, training or links to your work" aria-label="Experience"></textarea>
+<label><input type="checkbox" required>I am 18 or older. HFBNVS may share these details with employers.</label>
+<button type="submit">Send my details</button>
+</form>
+</section>
+
 <section id="join" hidden>
 <h2>Become a PR host</h2>
 <p>You invite people you know and trust, help them reserve their place and welcome them on the day.</p>
@@ -132,7 +148,7 @@ const ENDPOINT='';
 const tabs=document.querySelectorAll('[data-t]');
 function show(id){tabs.forEach(b=>{const on=b.dataset.t===id;b.setAttribute('aria-pressed',on);document.getElementById(b.dataset.t).hidden=!on})}
 tabs.forEach(b=>b.onclick=()=>show(b.dataset.t));
-function route(){const h=location.hash.slice(1);if(['lead','cover','staff','join'].includes(h))show(h)}
+function route(){const h=location.hash.slice(1);if(['lead','cover','staff','job','join'].includes(h))show(h)}
 route();addEventListener('hashchange',route);
 document.querySelectorAll('form').forEach(f=>f.onsubmit=async e=>{
 e.preventDefault();
