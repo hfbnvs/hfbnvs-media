@@ -13,3 +13,13 @@
 
 /* Video */
 .watch-video video{width:100%;display:block;background:#000}
+
+/* Show the full covers for posts 10 and 15 on laptop and larger screens. */
+@media (min-width: 851px) {
+  .story-image-link[href="post10.html"] .story-image,
+  .story-image-link[href="post15.html"] .story-image {
+    background-size: contain !important;
+    background-position: center !important;
+    background-color: #eeeae0 !important;
+  }
+}
