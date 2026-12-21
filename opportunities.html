@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HFBNVS opportunities and what happens when</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Sans+3:wght@400;700&display=swap');
+:root{--bg:#f7f8fc;--fg:#17153b;--card:#fff;--line:#cfd0e2;--sun:#ffb81c;--on:#17153b;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#121029;--fg:#eeedf8;--card:#1c1a3b;--line:#3b3866;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 'Source Sans 3',system-ui,sans-serif}
+main,header{max-width:900px;margin:auto;padding:24px 18px}
+h1,h2,h3,summary{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.2}
+h1{font-size:clamp(2rem,7vw,3.6rem);margin:12px 0}
+a{color:inherit}
+ul.op{list-style:none;padding:0;border-top:3px solid var(--fg)}
+.op a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.op a:hover{background:var(--sun);color:var(--on)}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+button,input{font:inherit;padding:10px 14px;border:2px solid var(--fg);background:var(--card);color:var(--fg)}
+button[aria-pressed=true]{background:var(--sun);color:var(--on)}
+input{width:100%;margin:12px 0}
+details{background:var(--card);border-bottom:1px solid var(--line);padding:12px}
+summary{cursor:pointer;font-weight:500}
+.s{font:700 .8rem 'Source Sans 3';border:1px solid currentColor;padding:1px 7px;margin-left:6px}
+</style>
+</head>
+<body>
+<header>
+<a href="https://hfbnvs-media.onrender.com/index.html">HFBNVS</a>
+<h1>Find your place before it happens.</h1>
+<p>Open doors first. Then the stories behind them.</p>
+<ul class="op" id="ops"></ul>
+<p><a href="https://hfbnvs-media.onrender.com/index.html#latest">Read the stories</a></p>
+</header>
+<main>
+<h2 id="guide">What happens, when this happens</h2>
+<p><b>Confirmed</b> has a fixed date or is published. <b>Agreed</b> is decided, with timing to follow. <b>Proposed</b> is open for your say.</p>
+<nav id="tabs"></nav>
+<input id="q" type="search" placeholder="Search: podcast, casting, scholarship, hire…" aria-label="Search all guide books">
+<div id="list" aria-live="polite"></div>
+<p><a href="mailto:hfbnvs@gmail.com?subject=My%20say%20on%20the%20guide%20book">Add your voice or suggest a change</a></p>
+</main>
+<script>
+const C='Confirmed',A='Agreed',P='Proposed';
+const books={
+'Project Adamawa':[
+['Before the inception meeting','Invitations stay open for three weeks, so nobody can say they were not invited.',A],
+['When the show runs','Out of This World is a live reality show on TikTok, with voting, evictions and prize money.',A],
+['When Golden Circle seats are taken','There are 50 seats. 13 cast members are chosen from those interested in casting. The other 37 are Maker chairs, and Makers are named as makers of the project.',A],
+['When a gift comes to the house','It stays in the house. Every cast member signs this clause before the show.',A],
+['When you give a house, equipment or outfits','You get a clear contract, and every contribution is accounted for.',A]],
+'Podcast':[
+['What Empire of Mind is','A mental literacy podcast with new episodes every week once it launches.',C],
+['8 weeks before recording','All first-season topics go on this page.',P],
+['Episode 1','What is mental literacy, and why is it a human right?',P],
+['Episode 2','Feeling less alone: real African experiences.',P],
+['Episode 3','Managing stress with practical tools.',P],
+['Episode 4','Building resilience.',P],
+['Episode 5','Better relationships at home.',P],
+['Episode 6','A mind-aware community.',P]],
+'PR':[
+['First conversation','You tell us your goal, audience and date.',P],
+['Within a week','We send a story plan, channels, timeline and quote.',P],
+['Before anything is published','You check names, facts and quotes, and approve.',P],
+['Event day','We capture photos, video and voices, with consent.',P],
+['After the event','We publish the story and share a report of what went out.',P]],
+'Hire us':[
+['What you can hire us for','Feature stories, PR, event coverage, documentaries, interviews and podcast production.',P],
+['How to start','Email hfbnvs@gmail.com with the subject “Hire us”.',C],
+['Before work begins','Scope, price, dates and who owns the material are agreed in writing.',P]],
+'Scholarship preparation (SPI)':[
+['Where it starts','SPI builds on Full Mind Use, a six-month mentor-led programme for ages 16 to 40.',C],
+['Who joins first','The first 40 Full Mind Use places are free.',C],
+['21 December 2026, 10:00 AM','Inception and Community Entry Meeting, Mentors Innovation Hub, Jimeta-Yola.',C],
+['Before work starts in a community','Its leaders must give their consent.',C],
+['Months 1 to 6','You learn to gather, understand and apply information.',C],
+['When you finish','You have a community project or business placement, a verified record of hours and a portfolio for scholarships and careers.',C],
+['When you apply for a scholarship','We help you match requirements, draft statements and gather references. No award is guaranteed.',P]]};
+const ops=[['Free Full Mind Use places (first 40)','Scholarship preparation (SPI)'],['Get ready for scholarships','Scholarship preparation (SPI)'],['Cast or Maker chair in Project Adamawa','Project Adamawa'],['Hear podcast topics early','Podcast'],['Tell your story through our PR','PR'],['Hire us','Hire us']];
+let cur='Project Adamawa';
+const $=id=>document.getElementById(id);
+function draw(){
+const q=$('q').value.trim().toLowerCase();
+$('tabs').innerHTML=Object.keys(books).map(b=>`<button aria-pressed="${!q&&b===cur}">${b}</button>`).join('');
+const rows=Object.entries(books).flatMap(([b,r])=>r.map(x=>[b,...x])).filter(x=>q?x.join(' ').toLowerCase().includes(q):x[0]===cur);
+$('list').innerHTML=rows.map(([b,w,t,s])=>`<details ${q?'open':''}><summary>${w}<span class="s">${s}</span></summary><p>${t}</p>${q?`<small>${b}</small>`:''}</details>`).join('')||'<p>Nothing found. Try another word, or email us your question.</p>';
+}
+function pick(b){cur=b;$('q').value='';draw()}
+$('tabs').onclick=e=>{if(e.target.tagName==='BUTTON')pick(e.target.textContent)};
+$('ops').innerHTML=ops.map(([t,b])=>`<li><a href="#guide" data-b="${b}"><b>${t}</b><span>See what happens</span></a></li>`).join('');
+$('ops').onclick=e=>{const a=e.target.closest('a');if(a)pick(a.dataset.b)};
+$('q').oninput=draw;
+draw();
+</script>
+</body>
+</html>
