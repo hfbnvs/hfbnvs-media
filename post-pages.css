@@ -29,3 +29,18 @@
 .p56-foot{margin-top:18px;color:#6b7280;font-size:.9rem}
 .p56-figure-small img{max-width:420px;margin:0 auto}
 .p56-figure-small figcaption{text-align:center}
+
+/* Article listening controls */
+.article-reader{margin:18px 0 26px;padding:14px 16px;border:1px solid #ddd6c8;border-radius:8px;background:#f1ebdd;color:#1c2540;font-family:"DM Sans",system-ui,sans-serif;font-size:.9rem;line-height:1.5}
+.reader-actions{display:flex;flex-wrap:wrap;gap:8px}
+.article-reader button,.article-reader select{font:inherit}
+.article-reader button{border:1px solid #9b792c;border-radius:24px;padding:8px 16px;background:transparent;color:#513e16;cursor:pointer;font-weight:600}
+.article-reader .reader-play{background:#705515;color:#fff}
+.article-reader button:disabled{opacity:.55;cursor:default}
+.article-reader button:focus-visible,.article-reader select:focus-visible,.article-reader summary:focus-visible{outline:3px solid #8a6a1c;outline-offset:3px}
+.article-reader details{margin-top:8px}
+.article-reader summary{cursor:pointer}
+.article-reader select{max-width:100%;padding:4px;color:#1c2540;background:#fff}
+.article-reader p{margin:4px 0}
+.reader-status{display:block}
+.reader-status:empty{display:none}
