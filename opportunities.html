@@ -68,6 +68,7 @@ const books={
 ['After the event','We publish the story and share a report of what went out.',P]],
 'Hire us':[
 ['What you can hire us for','Feature stories, PR, event coverage, documentaries, interviews and podcast production.',P],
+['When you need staff','Request trained staff for fashion, content, music and events, venues and eateries, brands, NGOs or institutions.',P],
 ['How to start','Email hfbnvs@gmail.com with the subject “Hire us”.',C],
 ['Before work begins','Scope, price, dates and who owns the material are agreed in writing.',P]],
 'Scholarship preparation (SPI)':[
@@ -78,7 +79,7 @@ const books={
 ['Months 1 to 6','You learn to gather, understand and apply information.',C],
 ['When you finish','You have a community project or business placement, a verified record of hours and a portfolio for scholarships and careers.',C],
 ['When you apply for a scholarship','We help you match requirements, draft statements and gather references. No award is guaranteed.',P]]};
-const ops=[['Free Full Mind Use places (first 40)','Scholarship preparation (SPI)'],['Get ready for scholarships','Scholarship preparation (SPI)'],['Cast or Maker chair in Project Adamawa','Project Adamawa'],['Hear podcast topics early','Podcast'],['Tell your story through our PR','PR'],['Hire us','Hire us']];
+const ops=[['Free Full Mind Use places (first 40)','Scholarship preparation (SPI)'],['Get ready for scholarships','Scholarship preparation (SPI)'],['Cast or Maker chair in Project Adamawa','Project Adamawa'],['Hear podcast topics early','Podcast'],['Lead my event','PR','pr.html#lead'],['Cover my event','PR','pr.html#cover'],['Staff your brand','Hire us','pr.html#staff'],['Join as a PR','PR','pr.html#join'],['Hire us: see how it works','Hire us']];
 let cur='Project Adamawa';
 const $=id=>document.getElementById(id);
 function draw(){
@@ -89,8 +90,8 @@ $('list').innerHTML=rows.map(([b,w,t,s])=>`<details ${q?'open':''}><summary>${w}
 }
 function pick(b){cur=b;$('q').value='';draw()}
 $('tabs').onclick=e=>{if(e.target.tagName==='BUTTON')pick(e.target.textContent)};
-$('ops').innerHTML=ops.map(([t,b])=>`<li><a href="#guide" data-b="${b}"><b>${t}</b><span>See what happens</span></a></li>`).join('');
-$('ops').onclick=e=>{const a=e.target.closest('a');if(a)pick(a.dataset.b)};
+$('ops').innerHTML=ops.map(([t,b,u])=>`<li><a href="${u||'#guide'}" ${u?'':`data-b="${b}"`}><b>${t}</b><span>${u?'Sign up':'See what happens'}</span></a></li>`).join('');
+$('ops').onclick=e=>{const a=e.target.closest('a');if(a&&a.dataset.b)pick(a.dataset.b)};
 $('q').oninput=draw;
 draw();
 </script>
