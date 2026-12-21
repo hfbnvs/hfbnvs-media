@@ -40,9 +40,13 @@ document.getElementById('year').textContent = new Date().getFullYear();
   const status = panel.querySelector('.reader-status');
   let voices = [], state = 'idle', chunks = [], index = 0, generation = 0, current = null;
   let saved = '';
-  try { saved = localStorage.getItem('hfbnvs-reading-voice') || ''; } catch {}
+  try { saved = localStorage.getItem('hfbnvs-reading-voice-v2') || ''; } catch {}
 
+  function isPreferredVoice(v) {
+    return v.name.trim().toLowerCase() === "google uk english male" && /^en[-_]gb$/i.test(v.lang);
+  }
   function rank(v) {
+    if (isPreferredVoice(v)) return 100;
     const name = v.name.toLowerCase();
     let score = /^en[-_]/i.test(v.lang) ? 20 : 0;
     if (/en[-_]ng/i.test(v.lang)) score += 7;
@@ -60,12 +64,12 @@ document.getElementById('year').textContent = new Date().getFullYear();
       return;
     }
     voices.forEach(v => select.add(new Option(v.name + ' (' + v.lang + ')', v.voiceURI)));
-    const preferred = saved || previous;
+    const preferred = saved || voices.find(isPreferredVoice)?.voiceURI || previous;
     if (voices.some(v => v.voiceURI === preferred)) select.value = preferred;
   }
   select.addEventListener('change', () => {
     saved = select.value;
-    try { localStorage.setItem('hfbnvs-reading-voice', saved); } catch {}
+    try { localStorage.setItem('hfbnvs-reading-voice-v2', saved); } catch {}
   });
   refreshVoices();
   synth.addEventListener('voiceschanged', refreshVoices);
