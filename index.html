@@ -30,6 +30,13 @@
     .home-opportunities .s{display:inline-block;font-size:.75rem;border:1px solid #b8aa90;border-radius:12px;padding:2px 7px;margin-left:8px}
     .home-opportunities a:focus-visible,.home-opportunities button:focus-visible,.home-opportunities input:focus-visible,.home-opportunities summary:focus-visible{outline:3px solid #a97d28;outline-offset:2px}
   </style>
+  <style>
+    .pr-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+    .pr-actions .button{align-items:center;justify-content:space-between;gap:14px;min-height:44px}
+    .pr-actions .button-outline{border:1px solid #d2a441;color:#f3d385}
+    .pr-actions a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+    @media(max-width:620px){.pr-actions{display:grid;grid-template-columns:1fr}.pr-actions .button{width:100%}}
+  </style>
 </head>
 <body>
   <div class="topline"><span>INDEPENDENT THINKING. POWERFUL STORYTELLING.</span><span>HAPPINESS FAMILY AND BUSINESS NEEDS VENTURES</span></div>
@@ -39,7 +46,7 @@
     </a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav class="nav">
-      <a href="#opportunities">Opportunities</a><a href="#latest">Stories</a><a href="#sections">Departments</a><a href="people-building-the-room.html">The Series</a><a href="#watch">Watch & Listen</a><a href="#golden">Golden Circle</a><a class="nav-cta" href="#about">About HFBNVS</a>
+      <a href="opportunities.html">Opportunities</a><a href="#latest">Stories</a><a href="#sections">Departments</a><a href="people-building-the-room.html">The Series</a><a href="#watch">Watch & Listen</a><a href="#golden">Golden Circle</a><a class="nav-cta" href="#about">About HFBNVS</a>
     </nav>
   </header>
 
@@ -50,6 +57,12 @@
         <h1>Stories that build minds.<br><em>Narratives that shape the future.</em></h1>
         <p class="hero-intro">Ideas, people and perspectives shaping business, culture and society. A platform for stories worth telling — and conversations worth having.</p>
         <div class="hero-actions"><a class="button button-gold" href="#latest">Explore the stories <span>↗</span></a><a class="text-link" href="#about">Discover HFBNVS <span>→</span></a></div>
+        <div class="pr-actions" aria-label="PR services">
+          <a class="button button-gold" href="pr.html#lead">Lead my event <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="pr.html#cover">Cover my event <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="pr.html#staff">Staff your brand <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="pr.html#join">Join as a PR <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
       <div class="hero-art hero-slider" id="heroSlider" role="region" aria-roledescription="carousel" aria-label="Featured stories">
       <div class="hs-label"><span>THE BIGGER PICTURE</span><span class="hs-count">01 / 09</span></div>

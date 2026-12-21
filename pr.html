@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HFBNVS: hire us or join us</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Source+Sans+3:wght@400;700&display=swap');
+:root{--bg:#f7f8fc;--fg:#17153b;--card:#fff;--sun:#ffb81c;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#121029;--fg:#eeedf8;--card:#1c1a3b;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 'Source Sans 3',system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 18px}
+h1,h2{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2rem,7vw,3.2rem)}
+a{color:inherit}
+button,input,select,textarea{font:inherit;width:100%;padding:11px;margin:5px 0;border:2px solid var(--fg);background:var(--card);color:var(--fg)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{flex:1 1 180px;width:auto}
+button[aria-pressed=true],button[type=submit]{background:var(--sun);color:#17153b;font-weight:700}
+input[type=checkbox]{width:auto;margin-right:8px}
+label{display:block;margin-top:8px}
+li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<main>
+<a href="index.html">HFBNVS</a>
+<h1>Hire us, or join us.</h1>
+<div class="tabs">
+<button data-t="lead" aria-pressed="true">Lead my event</button>
+<button data-t="cover" aria-pressed="false">Cover my event</button>
+<button data-t="staff" aria-pressed="false">Staff your brand</button>
+<button data-t="join" aria-pressed="false">Join as a PR</button>
+</div>
+
+<section id="lead">
+<h2>Let us lead your event</h2>
+<p>We take charge from idea to follow-up: planning, programme, teams, PR hosts and coverage. You approve the key decisions.</p>
+<p>Scope, budget and price are agreed in writing before work starts.</p>
+<form data-s="Lead my event request">
+<input name="Name" placeholder="Your name" required aria-label="Your name">
+<input name="WhatsApp" type="tel" placeholder="WhatsApp number" required aria-label="WhatsApp number">
+<input name="Event" placeholder="Event name or idea" required aria-label="Event name or idea">
+<label>Preferred date<input name="Date" type="date"></label>
+<input name="City" placeholder="City and venue" aria-label="City and venue">
+<input name="Guests" type="number" min="1" placeholder="Expected guests" aria-label="Expected guests">
+<textarea name="Goal" placeholder="What should this event achieve?" aria-label="Goal"></textarea>
+<button type="submit">Ask us to lead</button>
+</form>
+</section>
+
+<section id="cover" hidden>
+<h2>PR coverage for your event</h2>
+<ul>
+<li><b>Before:</b> announcement, story plan and invitations.</li>
+<li><b>On the day:</b> photos, video and guest voices, with consent.</li>
+<li><b>After:</b> published story and a report of what went out.</li>
+</ul>
+<p>Scope and price are agreed in writing before work starts.</p>
+<form data-s="Event PR coverage request">
+<input name="Name" placeholder="Your name" required aria-label="Your name">
+<input name="WhatsApp" type="tel" placeholder="WhatsApp number" required aria-label="WhatsApp number">
+<input name="Event" placeholder="Event name" required aria-label="Event name">
+<label>Event date<input name="Date" type="date" required></label>
+<input name="City" placeholder="City and venue" aria-label="City and venue">
+<textarea name="Goal" placeholder="Who should come, and what should they do?" aria-label="Goal"></textarea>
+<button type="submit">Request coverage</button>
+</form>
+</section>
+
+<section id="staff" hidden>
+<h2>Staff your brand</h2>
+<p>Do you need people for your brand or business? Hire us. We have well-trained staff for:</p>
+<ul>
+<li>Fashion houses, designers and tailors</li>
+<li>Creators, photographers and video makers</li>
+<li>Musicians, MCs, DJs and event planners</li>
+<li>Venues, hotels, lounges and eateries</li>
+<li>Brands, NGOs and institutions</li>
+</ul>
+<p>On-site support that strengthens the private sector. Roles, dates and pay are agreed in writing first.</p>
+<form data-s="Staff request">
+<input name="Name" placeholder="Your name" required aria-label="Your name">
+<input name="WhatsApp" type="tel" placeholder="WhatsApp number" required aria-label="WhatsApp number">
+<input name="Business" placeholder="Brand or business name" required aria-label="Brand or business name">
+<select name="Sector" required aria-label="Your sector">
+<option value="">Choose your sector</option>
+<option>Fashion, design or tailoring</option>
+<option>Content, photo or video</option>
+<option>Music, MC, DJ or event planning</option>
+<option>Venue, hotel, lounge or eatery</option>
+<option>Brand, NGO or institution</option>
+</select>
+<textarea name="Need" placeholder="Which roles, how many people, where and for how long?" required aria-label="Staff needed"></textarea>
+<label>Start date<input name="Start" type="date"></label>
+<button type="submit">Request staff</button>
+</form>
+</section>
+
+<section id="join" hidden>
+<h2>Become a PR host</h2>
+<p>You invite people you know and trust, help them reserve their place and welcome them on the day.</p>
+<ul>
+<li><b>New PR:</b> your first event.</li>
+<li><b>Established PR:</b> 5 or more of your guests have paid and attended.</li>
+<li><b>Lead PR:</b> 15 or more have paid and attended.</li>
+</ul>
+<p>Commission rises with each level. The rate, price and payment date are written on each event sheet before you invite anyone.</p>
+<h2>Our code</h2>
+<ul>
+<li>Get permission before sharing anyone’s name or number.</li>
+<li>Never collect money. Guests pay the organiser’s official account.</li>
+<li>Describe events honestly, with no pressure and no false promises.</li>
+<li>Never use your employer’s or customers’ private information.</li>
+</ul>
+<form data-s="PR host sign-up">
+<input name="Name" placeholder="Your name" required aria-label="Your name">
+<input name="WhatsApp" type="tel" placeholder="WhatsApp number" required aria-label="WhatsApp number">
+<input name="City" placeholder="Your city" required aria-label="Your city">
+<input name="Interests" placeholder="Events you’d like to host for (fashion, chess, business…)" aria-label="Event interests">
+<label><input type="checkbox" required>I am 18 or older and accept the code.</label>
+<button type="submit">Sign up as a PR</button>
+</form>
+</section>
+<p id="msg" role="status"></p>
+<p>Your details are used only to reply and arrange this work.</p>
+</main>
+<script>
+// Paste a form service address here (e.g. Formspree). While empty, the visitor's email app opens.
+const ENDPOINT='';
+const tabs=document.querySelectorAll('[data-t]');
+function show(id){tabs.forEach(b=>{const on=b.dataset.t===id;b.setAttribute('aria-pressed',on);document.getElementById(b.dataset.t).hidden=!on})}
+tabs.forEach(b=>b.onclick=()=>show(b.dataset.t));
+function route(){const h=location.hash.slice(1);if(['lead','cover','staff','join'].includes(h))show(h)}
+route();addEventListener('hashchange',route);
+document.querySelectorAll('form').forEach(f=>f.onsubmit=async e=>{
+e.preventDefault();
+const data=new FormData(f),msg=document.getElementById('msg');
+data.append('Type',f.dataset.s);
+if(!ENDPOINT){
+location.href='mailto:hfbnvs@gmail.com?subject='+encodeURIComponent(f.dataset.s)+'&body='+encodeURIComponent([...data].map(x=>x.join(': ')).join('\n'));
+msg.textContent='Press send in your email app to finish. If it did not open, email hfbnvs@gmail.com.';return}
+try{const r=await fetch(ENDPOINT,{method:'POST',body:data,headers:{Accept:'application/json'}});if(!r.ok)throw 0;f.reset();msg.textContent='Received. We will contact you on WhatsApp.'}
+catch{msg.textContent='That did not send. Try again or email hfbnvs@gmail.com.'}
+});
+</script>
+</body>
+</html>
