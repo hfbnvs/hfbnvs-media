@@ -119,11 +119,13 @@
       <h2>HFBNVS open opportunities, <em>find your place with HFBNVS</em></h2>
       <p>Explore opportunities and see what happens when you take part.</p>
       <ul class="op" id="ops"></ul>
+      <div id="opportunity-guide" hidden>
       <h3 id="guide">What happens, when this happens</h3>
       <p><b>Confirmed</b> has a fixed date or is published. <b>Agreed</b> is decided, with timing to follow. <b>Proposed</b> is open for your say.</p>
       <nav id="tabs" aria-label="Opportunity guides"></nav>
       <label class="guide-search">Search the guides <input id="q" type="search" placeholder="Search: podcast, casting, scholarship, hire…"></label>
       <div id="list" aria-live="polite"></div>
+      </div>
       <p><a class="text-link" href="opportunities.html">Open the full opportunities page ↗</a></p>
       <p><a class="text-link" href="mailto:hfbnvs@gmail.com?subject=My%20say%20on%20the%20guide%20book">Add your voice or suggest a change ↗</a></p>
     </section>
@@ -172,9 +174,9 @@ $('tabs').innerHTML=Object.keys(books).map(b=>`<button aria-pressed="${!q&&b===c
 const rows=Object.entries(books).flatMap(([b,r])=>r.map(x=>[b,...x])).filter(x=>q?x.join(' ').toLowerCase().includes(q):x[0]===cur);
 $('list').innerHTML=rows.map(([b,w,t,s])=>`<details ${q?'open':''}><summary>${w}<span class="s">${s}</span></summary><p>${t}</p>${q?`<small>${b}</small>`:''}</details>`).join('')||'<p>Nothing found. Try another word, or email us your question.</p>';
 }
-function pick(b){cur=b;$('q').value='';draw()}
+function pick(b){cur=b;$('q').value='';$('opportunity-guide').hidden=false;draw()}
 $('tabs').onclick=e=>{if(e.target.tagName==='BUTTON')pick(e.target.textContent)};
-$('ops').innerHTML=ops.map(([t,b])=>`<li><a href="#guide" data-b="${b}"><b>${t}</b><span>See what happens</span></a></li>`).join('');
+$('ops').innerHTML=ops.map(([t,b])=>`<li><a href="#guide" aria-controls="opportunity-guide" data-b="${b}"><b>${t}</b><span>See what happens</span></a></li>`).join('');
 $('ops').onclick=e=>{const a=e.target.closest('a');if(a)pick(a.dataset.b)};
 $('q').oninput=draw;
 draw();
