@@ -1,23 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1080" role="img" aria-labelledby="title desc">
-<title id="title">How We Use AIDA</title><desc id="desc">Attention, Interest, Desire and Action are used openly to strengthen thinking and invite people to build on purpose.</desc>
+<title id="title">How We Use AIDA</title>
+<desc id="desc">Attention: begin with a scene you can picture. Interest: explain how a mind forms. Desire: show the mind you could live in. Action: invite you to build on purpose.</desc>
 <rect width="900" height="1080" fill="#061b43"/>
 <text x="450" y="105" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="2">HOW WE USE AIDA</text>
 <text x="450" y="155" text-anchor="middle" fill="#e5bd62" font-family="Georgia,serif" font-size="28" font-style="italic">in the open, to strengthen your thinking</text>
 <path d="M270 195 H630" stroke="#b58b35" stroke-width="2"/>
 <path d="M105 920 V270" stroke="#e9b83f" stroke-width="6"/><path d="M88 300 L105 265 L122 300" fill="none" stroke="#e9b83f" stroke-width="6"/>
 <g font-family="Arial,sans-serif">
-<rect x="170" y="700" width="590" height="145" rx="20" fill="none" stroke="#d9b04d" stroke-width="4"/>
-<circle cx="230" cy="772" r="31" fill="#e9b83f"/><text x="230" y="783" text-anchor="middle" fill="#102044" font-size="27" font-weight="700">1</text>
-<text x="285" y="755" fill="#fff" font-size="32" font-weight="700">ATTENTION</text><text x="285" y="802" fill="#dce4f3" font-size="23">We open with a scene you can picture</text>
-<rect x="250" y="525" width="510" height="145" rx="20" fill="none" stroke="#d9b04d" stroke-width="4"/>
-<circle cx="310" cy="597" r="31" fill="#e9b83f"/><text x="310" y="608" text-anchor="middle" fill="#102044" font-size="27" font-weight="700">2</text>
-<text x="365" y="580" fill="#fff" font-size="32" font-weight="700">INTEREST</text><text x="365" y="627" fill="#dce4f3" font-size="23">We explain how a mind forms</text>
-<rect x="330" y="350" width="430" height="145" rx="20" fill="none" stroke="#d9b04d" stroke-width="4"/>
-<circle cx="390" cy="422" r="31" fill="#e9b83f"/><text x="390" y="433" text-anchor="middle" fill="#102044" font-size="27" font-weight="700">3</text>
-<text x="445" y="405" fill="#fff" font-size="32" font-weight="700">DESIRE</text><text x="445" y="452" fill="#dce4f3" font-size="23">We show the mind you could live in</text>
-<rect x="410" y="175" width="350" height="145" rx="20" fill="#e9b83f"/>
-<circle cx="470" cy="247" r="31" fill="#102044"/><text x="470" y="258" text-anchor="middle" fill="#e9b83f" font-size="27" font-weight="700">4</text>
-<text x="525" y="230" fill="#102044" font-size="32" font-weight="700">ACTION</text><text x="525" y="277" fill="#102044" font-size="23">We invite you to build on purpose</text>
+<rect x="140" y="700" width="620" height="145" rx="20" fill="none" stroke="#d9b04d" stroke-width="4"/>
+<circle cx="200" cy="772" r="31" fill="#e9b83f"/><text x="200" y="783" text-anchor="middle" fill="#102044" font-size="27" font-weight="700">1</text>
+<text x="255" y="755" fill="#fff" font-size="32" font-weight="700">ATTENTION</text><text x="255" y="802" fill="#dce4f3" font-size="23">We begin with a scene you can picture</text>
+<rect x="180" y="525" width="580" height="145" rx="20" fill="none" stroke="#d9b04d" stroke-width="4"/>
+<circle cx="240" cy="597" r="31" fill="#e9b83f"/><text x="240" y="608" text-anchor="middle" fill="#102044" font-size="27" font-weight="700">2</text>
+<text x="295" y="580" fill="#fff" font-size="32" font-weight="700">INTEREST</text><text x="295" y="627" fill="#dce4f3" font-size="23">We explain how a mind forms</text>
+<rect x="220" y="350" width="540" height="145" rx="20" fill="none" stroke="#d9b04d" stroke-width="4"/>
+<circle cx="280" cy="422" r="31" fill="#e9b83f"/><text x="280" y="433" text-anchor="middle" fill="#102044" font-size="27" font-weight="700">3</text>
+<text x="335" y="405" fill="#fff" font-size="32" font-weight="700">DESIRE</text><text x="335" y="452" fill="#dce4f3" font-size="22">We show the mind you could</text><text x="335" y="479" fill="#dce4f3" font-size="22">live in</text>
+<rect x="260" y="175" width="500" height="145" rx="20" fill="#e9b83f"/>
+<circle cx="320" cy="247" r="31" fill="#102044"/><text x="320" y="258" text-anchor="middle" fill="#e9b83f" font-size="27" font-weight="700">4</text>
+<text x="375" y="230" fill="#102044" font-size="32" font-weight="700">ACTION</text><text x="375" y="277" fill="#102044" font-size="22">We invite you to build</text><text x="375" y="304" fill="#102044" font-size="22">on purpose</text>
 </g>
 <text x="450" y="975" text-anchor="middle" fill="#e9b83f" font-family="Georgia,serif" font-size="32" font-style="italic">Start at the bottom and climb.</text>
 <text x="450" y="1040" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="24" font-weight="700">hfbnvs</text>
