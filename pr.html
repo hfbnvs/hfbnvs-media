@@ -32,7 +32,7 @@ li{margin-bottom:6px}
 <button data-t="cover" aria-pressed="false">Cover my event</button>
 <button data-t="staff" aria-pressed="false">Staff your brand</button>
 <button data-t="job" aria-pressed="false">Find a job</button>
-<button data-t="join" aria-pressed="false">Join as a PR</button>
+
 </div>
 
 <section id="lead">
@@ -101,14 +101,14 @@ li{margin-bottom:6px}
 
 <section id="job" hidden>
 <h2>HFBNVS Jobs,<br>Change your story</h2>
-<p>Tell us your skill. We will contact you when a suitable opening or training comes up. Signing up does not guarantee a job.</p>
+<p>Tell us your skill and upload your CV. We will contact you when a suitable opening or training comes up. Signing up does not guarantee a job.</p>
 <form data-s="Job seeker sign-up">
 <input name="Name" placeholder="Your name" required aria-label="Your name">
 <input name="WhatsApp" type="tel" placeholder="WhatsApp number" required aria-label="WhatsApp number">
 <input name="City" placeholder="Your city" required aria-label="Your city">
 <select name="Field" required aria-label="Where you want to work"><option value="">Where do you want to work?</option><option>Fashion houses, designers and tailors</option><option>Creators, photographers and video makers</option><option>Musicians, MCs, DJs and event planners</option><option>Venues, hotels, lounges and eateries</option><option>Brands, NGOs and institutions</option></select>
 <input name="Skill" placeholder="Your skill or role (tailor, DJ, waiter…)" required aria-label="Your skill or role">
-<textarea name="Experience" placeholder="Experience, training or links to your work" aria-label="Experience"></textarea>
+<textarea name="Experience" placeholder="Experience, training or links to your work" aria-label="Experience"></textarea>\n<label for="cv">Upload your CV (PDF, DOC or DOCX; max 5 MB)</label>\n<input id="cv" name="CV" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
 <label><input type="checkbox" required>I am 18 or older. HFBNVS may share these details with employers.</label>
 <button type="submit">Send my details</button>
 </form>
@@ -152,7 +152,7 @@ function route(){const h=location.hash.slice(1);if(['lead','cover','staff','job'
 route();addEventListener('hashchange',route);
 document.querySelectorAll('form').forEach(f=>f.onsubmit=async e=>{
 e.preventDefault();
-const data=new FormData(f),msg=document.getElementById('msg');
+const data=new FormData(f),msg=document.getElementById('msg');\nconst cv=f.querySelector('input[type=file]');\nif(f.dataset.s==='Job seeker sign-up' && cv.files[0] && cv.files[0].size>5*1024*1024){msg.textContent='Your CV is larger than 5 MB. Please choose a smaller file.';return}
 data.append('Type',f.dataset.s);
 if(!ENDPOINT){
 location.href='mailto:hfbnvs@gmail.com?subject='+encodeURIComponent(f.dataset.s)+'&body='+encodeURIComponent([...data].map(x=>x.join(': ')).join('\n'));
