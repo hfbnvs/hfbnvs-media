@@ -13,6 +13,25 @@
   <link rel="stylesheet" href="updates.css">
   <link rel="stylesheet" href="slider.css">
 
+
+  <style>
+    .full-screen-slider{position:relative;width:100%;height:100svh;min-height:560px;max-height:100svh;margin:0;border:0!important;border-radius:0!important}
+    .full-screen-slider .hs-slide{padding:0 9vw 13vh;justify-content:flex-end}
+    .full-screen-slider .hs-title{font-size:clamp(2.2rem,5.6vw,5.2rem);max-width:850px;line-height:1.08}
+    .full-screen-slider .hs-opening .hs-bg{background-size:cover;background-position:center}
+    .full-screen-slider .hs-opening::before{background:linear-gradient(90deg,rgba(3,15,48,.18) 0%,rgba(3,15,48,.08) 46%,rgba(3,15,48,.25) 100%),linear-gradient(0deg,rgba(3,15,48,.76),transparent 58%)}
+    .full-screen-slider .hs-opening .hs-title{max-width:780px}
+    .full-screen-slider .hs-description{position:relative;z-index:2;max-width:560px;margin-top:14px;color:#fff;font-size:clamp(1rem,1.5vw,1.3rem);line-height:1.5}
+    .full-screen-slider .hs-kicker{font-size:.78rem}
+    .full-screen-slider .hs-cta{font-size:1rem;margin-top:20px}
+    .full-screen-slider .hs-prev,.full-screen-slider .hs-next{width:52px;height:52px}
+    .full-screen-slider .hs-prev{left:28px}.full-screen-slider .hs-next{right:28px}
+    .full-screen-slider .hs-dots{left:9vw;bottom:38px;gap:9px}
+    .full-screen-slider .hs-dots button{width:26px;height:4px}.full-screen-slider .hs-dots button.is-active{width:42px}
+    .full-screen-slider .hs-skip{position:absolute;right:28px;bottom:31px;z-index:8;color:#fff;text-decoration:none;font-size:.78rem;letter-spacing:.06em}
+    @media(max-width:700px){.full-screen-slider{min-height:600px;height:100svh}.full-screen-slider .hs-slide{padding:0 24px 120px}.full-screen-slider .hs-title{font-size:clamp(2rem,9vw,3.5rem);max-width:100%}.full-screen-slider .hs-label{left:22px;right:22px;top:22px;font-size:.58rem;letter-spacing:.12em}.full-screen-slider .hs-prev,.full-screen-slider .hs-next{display:flex;top:auto;bottom:76px;width:38px;height:38px}.full-screen-slider .hs-prev{left:auto;right:72px}.full-screen-slider .hs-next{right:22px}.full-screen-slider .hs-dots{left:24px;right:130px;bottom:91px;gap:5px}.full-screen-slider .hs-dots button{width:12px}.full-screen-slider .hs-dots button.is-active{width:22px}.full-screen-slider .hs-skip{right:22px;bottom:22px}.full-screen-slider .hs-description{font-size:1rem}}
+    @media(prefers-reduced-motion:reduce){.full-screen-slider .hs-slide{transition:none}}
+  </style>
   <style>
     .home-opportunities{background:#eeeae0;color:#101b2d}
     .home-opportunities>p:not(.eyebrow){max-width:760px;line-height:1.6}
@@ -52,7 +71,7 @@
   </style>
 </head>
 <body>
-  <div class="topline"><span>INDEPENDENT THINKING. POWERFUL STORYTELLING.</span><span>HAPPINESS FAMILY AND BUSINESS NEEDS VENTURES</span></div>
+  <div id="site-content" class="topline"><span>INDEPENDENT THINKING. POWERFUL STORYTELLING.</span><span>HAPPINESS FAMILY AND BUSINESS NEEDS VENTURES</span></div>
   <header class="site-header">
     <a class="brand" href="#" aria-label="HFBNVS home">
       <img class="brand-logo" src="hfbnvs-logo.png" alt="hfbnvs - Strengthening the Private Sector">
@@ -64,32 +83,28 @@
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> THE HFBNVS EDITORIAL PLATFORM</p>
-        <h1>Stories that build minds.<br><em>Narratives that shape the future.</em></h1>
-        <p class="hero-intro">Ideas, people and perspectives shaping business, culture and society. A platform for stories worth telling — and conversations worth having.</p>
-        <div class="hero-actions"><a class="button button-gold" href="#latest">Explore the stories <span>↗</span></a><a class="text-link" href="#about">Discover HFBNVS <span>→</span></a></div>
-
-      </div>
-      <div class="hero-art hero-slider" id="heroSlider" role="region" aria-roledescription="carousel" aria-label="Featured stories">
-      <div class="hs-label"><span>THE BIGGER PICTURE</span><span class="hs-count">01 / 09</span></div>
-
-      <a class="hs-slide is-active" href="#latest"><span class="hs-bg" style="background-image:url('Waha.jpeg');background-position:center 12%"></span><span class="hs-kicker">BEYOND THE HEADLINES</span><strong class="hs-title">Look closer.<br>Think deeper.</strong><span class="hs-cta">Explore the stories ↗</span></a>
-      <a class="hs-slide" href="post9.html"><span class="hs-bg" style="background-image:url('hfbnvs-instagram-frame.png');background-position:center 25%"></span><span class="hs-kicker">PROJECT ADAMAWA · EMPIRE OF MIND</span><strong class="hs-title">We have been building in the dark. Here is how we switch the light on.</strong><span class="hs-cta">Read the story ↗</span></a>
-      <a class="hs-slide" href="post6.html"><span class="hs-bg" style="background-image:url('vivian-olisa-card.jpg');background-position:center 22%"></span><span class="hs-kicker">FIRST IN ADAMAWA</span><strong class="hs-title">Adamawa’s first FIDE-rated tournament, and the story behind it</strong><span class="hs-cta">Read the story ↗</span></a>
-      <a class="hs-slide" href="post2.html"><span class="hs-bg" style="background-image:url('Me.jpeg');background-position:center 20%"></span><span class="hs-kicker">BRANDS WE WORK WITH · MENTORS INNOVATION HUB</span><strong class="hs-title">Five years. 6,000+ direct beneficiaries. One story we couldn’t get wrong.</strong><span class="hs-cta">Read the story ↗</span></a>
-      <a class="hs-slide" href="post3.html"><span class="hs-bg" style="background-image:url('Queen_Samson_Cast_One.png');background-position:center 15%"></span><span class="hs-kicker">ENTERTAINMENT FOR DEVELOPMENT</span><strong class="hs-title">Adamawa isn’t quiet. It’s ready to be seen.</strong><span class="hs-cta">Read the story ↗</span></a>
-      <a class="hs-slide" href="post1.html"><span class="hs-bg" style="background-image:url('932420344_1856017739383701_1719867414611258309_n.jpg');background-position:center 30%"></span><span class="hs-kicker">ADAMAWA FASHION XPO 26 · ZIMCY FASHION</span><strong class="hs-title">100 expos. 34 years. One question: can culture open markets?</strong><span class="hs-cta">Read the story ↗</span></a>
-      <a class="hs-slide" href="post4.html"><span class="hs-bg" style="background-image:url('da3f1fda-7464-473c-b22c-a2c7acbb8c30.png');background-position:center 30%"></span><span class="hs-kicker">OPPORTUNITIES IN ADAMAWA · FULL MIND USE</span><strong class="hs-title">The first forty places in Full Mind Use are free.</strong><span class="hs-cta">Read the story ↗</span></a>
-      <a class="hs-slide" href="post8.html"><span class="hs-bg" style="background-image:url('alpine-with-spear.jpg');background-position:center 20%"></span><span class="hs-kicker">OUR 23-YEAR PROMISE</span><strong class="hs-title">A word for the history books: poverty.</strong><span class="hs-cta">Read the story ↗</span></a>
-      <a class="hs-slide" href="mailto:hfbnvs@gmail.com?subject=Join%20the%20HFBNVS%20reader%20base"><span class="hs-bg" style="background-image:url('empire-of-mind-podcast.jpg');background-position:center 30%"></span><span class="hs-kicker">COMING SOON · THE PODCAST</span><strong class="hs-title">Empire of Mind: our mental literacy podcast is in the making.</strong><span class="hs-cta">Be first to hear it ↗</span></a>
-      <button class="hs-prev" type="button" aria-label="Previous slide">‹</button>
-      <button class="hs-next" type="button" aria-label="Next slide">›</button>
-      <div class="hs-dots"></div>
-      <div class="hs-progress"><i></i></div>
-    </div>
-    </section>
+  <section class="hero-art hero-slider full-screen-slider" id="heroSlider" role="region" aria-roledescription="carousel" aria-label="HFBNVS opening and featured stories">
+    <div class="hs-label"><span>HAPPINESS FAMILY AND BUSINESS NEEDS VENTURES</span><span class="hs-count">01 / 10</span></div>
+    <a class="hs-slide hs-opening is-active" href="remember.html" aria-label="Begin the Remember Who You Are purpose discovery experience">
+      <span class="hs-bg" style="background-image:url('remember.jpg');background-position:center"></span>
+      <span class="hs-kicker">HFBNVS GOLDEN CIRCLE · AN INVITATION</span>
+      <strong class="hs-title">You are so important.<br>Have you started making your story count?</strong>
+      <span class="hs-description">Each of us is here on earth with something important to leave behind.</span>
+      <span class="hs-cta">Begin your purpose discovery ↗</span>
+    </a>
+    <a class="hs-slide" href="#latest"><span class="hs-bg" style="background-image:url('Waha.jpeg');background-position:center 12%"></span><span class="hs-kicker">BEYOND THE HEADLINES</span><strong class="hs-title">Look closer.<br>Think deeper.</strong><span class="hs-cta">Explore the stories ↗</span></a>
+    <a class="hs-slide" href="post9.html"><span class="hs-bg" style="background-image:url('hfbnvs-instagram-frame.png');background-position:center 25%"></span><span class="hs-kicker">PROJECT ADAMAWA · EMPIRE OF MIND</span><strong class="hs-title">We have been building in the dark. Here is how we switch the light on.</strong><span class="hs-cta">Read the story ↗</span></a>
+    <a class="hs-slide" href="post6.html"><span class="hs-bg" style="background-image:url('vivian-olisa-card.jpg');background-position:center 22%"></span><span class="hs-kicker">FIRST IN ADAMAWA</span><strong class="hs-title">Adamawa’s first FIDE-rated tournament, and the story behind it</strong><span class="hs-cta">Read the story ↗</span></a>
+    <a class="hs-slide" href="post2.html"><span class="hs-bg" style="background-image:url('Me.jpeg');background-position:center 20%"></span><span class="hs-kicker">BRANDS WE WORK WITH · MENTORS INNOVATION HUB</span><strong class="hs-title">Five years. 6,000+ direct beneficiaries. One story we couldn’t get wrong.</strong><span class="hs-cta">Read the story ↗</span></a>
+    <a class="hs-slide" href="post3.html"><span class="hs-bg" style="background-image:url('Queen_Samson_Cast_One.png');background-position:center 15%"></span><span class="hs-kicker">ENTERTAINMENT FOR DEVELOPMENT</span><strong class="hs-title">Adamawa isn’t quiet. It’s ready to be seen.</strong><span class="hs-cta">Read the story ↗</span></a>
+    <a class="hs-slide" href="post1.html"><span class="hs-bg" style="background-image:url('932420344_1856017739383701_1719867414611258309_n.jpg');background-position:center 30%"></span><span class="hs-kicker">ADAMAWA FASHION XPO 26 · ZIMCY FASHION</span><strong class="hs-title">100 expos. 34 years. One question: can culture open markets?</strong><span class="hs-cta">Read the story ↗</span></a>
+    <a class="hs-slide" href="post4.html"><span class="hs-bg" style="background-image:url('da3f1fda-7464-473c-b22c-a2c7acbb8c30.png');background-position:center 30%"></span><span class="hs-kicker">OPPORTUNITIES IN ADAMAWA · FULL MIND USE</span><strong class="hs-title">The first forty places in Full Mind Use are free.</strong><span class="hs-cta">Read the story ↗</span></a>
+    <a class="hs-slide" href="post8.html"><span class="hs-bg" style="background-image:url('alpine-with-spear.jpg');background-position:center 20%"></span><span class="hs-kicker">OUR 23-YEAR PROMISE</span><strong class="hs-title">A word for the history books: poverty.</strong><span class="hs-cta">Read the story ↗</span></a>
+    <a class="hs-slide" href="mailto:hfbnvs@gmail.com?subject=Join%20the%20HFBNVS%20reader%20base"><span class="hs-bg" style="background-image:url('empire-of-mind-podcast.jpg');background-position:center 30%"></span><span class="hs-kicker">COMING SOON · THE PODCAST</span><strong class="hs-title">Empire of Mind: our mental literacy podcast is in the making.</strong><span class="hs-cta">Be first to hear it ↗</span></a>
+    <button class="hs-prev" type="button" aria-label="Previous slide">‹</button><button class="hs-next" type="button" aria-label="Next slide">›</button>
+    <div class="hs-dots"></div><div class="hs-progress"><i></i></div>
+    <a class="hs-skip" href="#site-content">Skip to website content ↓</a>
+  </section>ion>
 
 
     <section id="jobs">
