@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HFBNVS: hire us or join us</title>
-<meta name="description" content="PR host, cover, staff, job seeker and membership sign-ups with HFBNVS.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Source+Sans+3:wght@400;700&display=swap');
 :root{--bg:#f7f8fc;--fg:#17153b;--card:#fff;--sun:#ffb81c;color-scheme:light}
@@ -33,8 +32,7 @@ li{margin-bottom:6px}
 <button data-t="cover" aria-pressed="false">Cover my event</button>
 <button data-t="staff" aria-pressed="false">Staff your brand</button>
 <button data-t="job" aria-pressed="false">Find a job</button>
-<button data-t="join" aria-pressed="false">Be an event PR</button>
-
+<button data-t="join" aria-pressed="false">Join as a PR</button>
 </div>
 
 <section id="lead">
@@ -103,7 +101,7 @@ li{margin-bottom:6px}
 
 <section id="job" hidden>
 <h2>HFBNVS Jobs,<br>Change your story</h2>
-<p>Tell us your skill and send us your CV on WhatsApp. We will contact you when a suitable opening or training comes up. Signing up does not guarantee a job.</p>
+<p>Tell us your skill. We will contact you when a suitable opening or training comes up. Signing up does not guarantee a job.</p>
 <form data-s="Job seeker sign-up">
 <input name="Name" placeholder="Your name" required aria-label="Your name">
 <input name="WhatsApp" type="tel" placeholder="WhatsApp number" required aria-label="WhatsApp number">
@@ -111,14 +109,16 @@ li{margin-bottom:6px}
 <select name="Field" required aria-label="Where you want to work"><option value="">Where do you want to work?</option><option>Fashion houses, designers and tailors</option><option>Creators, photographers and video makers</option><option>Musicians, MCs, DJs and event planners</option><option>Venues, hotels, lounges and eateries</option><option>Brands, NGOs and institutions</option></select>
 <input name="Skill" placeholder="Your skill or role (tailor, DJ, waiter…)" required aria-label="Your skill or role">
 <textarea name="Experience" placeholder="Experience, training or links to your work" aria-label="Experience"></textarea>
-<p>Send your CV to us on WhatsApp: <a href="https://wa.me/2349169836824?text=Hello%20HFBNVS%2C%20here%20is%20my%20CV." target="_blank" rel="noopener" style="color:inherit">09169836824</a>.</p>
-<label><input type="checkbox" required>I am 18 or older. HFBNVS may share these details with employers.</label>
+<label for="job-cv">Upload your CV (optional)</label>
+<input id="job-cv" name="CV" type="file" accept=".pdf,.doc,.docx" aria-describedby="cv-help">
+<small id="cv-help">PDF, DOC or DOCX, up to 5 MB. If your email app opens, attach your CV to the email before sending.</small>
+<label><input type="checkbox" required>I am 18 or older. HFBNVS may share these details, including my CV if provided, with employers.</label>
 <button type="submit">Send my details</button>
 </form>
 </section>
 
 <section id="join" hidden>
-<h2>Become an event PR</h2>
+<h2>Become a PR host</h2>
 <p>You invite people you know and trust, help them reserve their place and welcome them on the day.</p>
 <ul>
 <li><b>New PR:</b> your first event.</li>
@@ -147,7 +147,7 @@ li{margin-bottom:6px}
 </main>
 <script>
 // Paste a form service address here (e.g. Formspree). While empty, the visitor's email app opens.
-const ENDPOINT='https://formspree.io/f/mjyrjjep';
+const ENDPOINT='';
 const tabs=document.querySelectorAll('[data-t]');
 function show(id){tabs.forEach(b=>{const on=b.dataset.t===id;b.setAttribute('aria-pressed',on);document.getElementById(b.dataset.t).hidden=!on})}
 tabs.forEach(b=>b.onclick=()=>show(b.dataset.t));
@@ -156,14 +156,17 @@ route();addEventListener('hashchange',route);
 document.querySelectorAll('form').forEach(f=>f.onsubmit=async e=>{
 e.preventDefault();
 const data=new FormData(f),msg=document.getElementById('msg');
+ const cv=f.querySelector('#job-cv')?.files[0];
+ if(cv && (!/\.(pdf|doc|docx)$/i.test(cv.name) || cv.size>5*1024*1024 || !cv.size)){
+   msg.textContent='Please choose a PDF, DOC or DOCX file up to 5 MB.';
+   return;
+ }
+ if(!cv) data.delete('CV');
 data.append('Type',f.dataset.s);
 if(!ENDPOINT){
-location.href='mailto:hfbnvs@gmail.com?subject='+encodeURIComponent(f.dataset.s)+'&body='+encodeURIComponent([...data].map(x=>x.join(': ')).join('\n'));
-msg.textContent='Press send in your email app to finish. If it did not open, email hfbnvs@gmail.com.';return}
-msg.textContent='Sending…';
-const job=f.dataset.s==='Job seeker sign-up';
-try{const r=await fetch(ENDPOINT,{method:'POST',body:data,headers:{Accept:'application/json'}});if(!r.ok)throw 0;f.reset();
-msg.textContent=job?'Received. Now send your CV to us on WhatsApp: 09169836824.':'Received. We will contact you on WhatsApp.'}
+location.href='mailto:hfbnvs@gmail.com?subject='+encodeURIComponent(f.dataset.s)+'&body='+encodeURIComponent([...data].filter(([key])=>key!=='CV').map(x=>x.join(': ')).join('\n'));
+msg.textContent=cv?'Attach your CV to the email before pressing Send. If your email app did not open, email hfbnvs@gmail.com with your details and CV.':'Press send in your email app to finish. If it did not open, email hfbnvs@gmail.com.';return}
+try{const r=await fetch(ENDPOINT,{method:'POST',body:data,headers:{Accept:'application/json'}});if(!r.ok)throw 0;f.reset();msg.textContent='Received. We will contact you on WhatsApp.'}
 catch{msg.textContent='That did not send. Try again or email hfbnvs@gmail.com.'}
 });
 </script>
