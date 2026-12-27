@@ -15,8 +15,15 @@ if (toggle && nav) {
 document.getElementById('year').textContent = new Date().getFullYear();
 /* Read the article aloud using the voices available on the reader's device. */
 (() => {
-  const article = document.querySelector('.p56-article');
-  if (!article || !('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) return;
+  const article = document.querySelector('.p56-article, main.fmu');
+  if (!article) return;
+  if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
+    const note = document.createElement('p');
+    note.textContent = 'To listen to this page, open it in Chrome or Safari.';
+    const heading = article.querySelector('h1');
+    if (heading) heading.after(note); else article.prepend(note);
+    return;
+  }
   const synth = window.speechSynthesis;
   const panel = document.createElement('section');
   panel.className = 'article-reader';
