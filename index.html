@@ -82,7 +82,7 @@
     </a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav class="nav">
-      <a href="opportunities.html">Opportunities</a><a href="#latest">Stories</a><a href="#sections">Departments</a><a href="full-mind-use.html">Full Mind Use</a><a href="people-building-the-room.html">The Series</a><a href="#watch">Watch & Listen</a><a href="#golden">Golden Circle</a><a class="nav-cta" href="#about">About HFBNVS</a>
+      <a href="opportunities.html">Opportunities</a><a href="#guide">What Happens</a><a href="#latest">Stories</a><a href="#sections">Departments</a><a href="full-mind-use.html">Full Mind Use</a><a href="people-building-the-room.html">The Series</a><a href="#watch">Watch & Listen</a><a href="#golden">Golden Circle</a><a class="nav-cta" href="#about">About HFBNVS</a>
     </nav>
   </header>
 
@@ -366,5 +366,11 @@ draw();
   <script src="stories.js"></script>
   <script src="hero-slider.js"></script>
   <script src="script.js"></script>
+<script>
+// The "What Happens" tab opens the guide, which is otherwise hidden
+function showGuide(){const g=document.getElementById('opportunity-guide');g.hidden=false;document.getElementById('guide').scrollIntoView()}
+document.querySelector('.nav a[href="#guide"]').addEventListener('click',e=>{e.preventDefault();history.replaceState(null,'','#guide');showGuide()});
+if(location.hash==='#guide')addEventListener('load',showGuide);
+</script>
 </body>
 </html>
